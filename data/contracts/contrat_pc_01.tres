@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ContractDef" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://core/defs/contract_def.gd" id="1_contract"]
+[ext_resource type="Script" path="res://core/defs/component_def.gd" id="2_comp"]
+[ext_resource type="Resource" path="res://data/components/socket_cpu.tres" id="3_cpu"]
+[ext_resource type="Resource" path="res://data/components/slot_ram.tres" id="4_ram"]
+[ext_resource type="Resource" path="res://data/components/regulateur_vrm.tres" id="5_vrm"]
+[ext_resource type="Resource" path="res://data/components/dissipateur.tres" id="6_heatsink"]
+[ext_resource type="Resource" path="res://data/components/connecteur_externe.tres" id="7_conn"]
+[ext_resource type="Resource" path="res://data/components/capot_ventile.tres" id="8_cap"]
+
+[resource]
+script = ExtResource("1_contract")
+title = "Ordinateur simplifié x10"
+quantity = 10
+min_compute = 50.0
+max_temperature = 80.0
+max_unit_cost = 200.0
+available_components = Array[ExtResource("2_comp")]([ExtResource("3_cpu"), ExtResource("4_ram"), ExtResource("5_vrm"), ExtResource("6_heatsink"), ExtResource("7_conn"), ExtResource("8_cap")])

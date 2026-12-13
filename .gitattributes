@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+*.import
+
+# Mono (C#) specific ignores
+.mono/
+data_*/
+nupkg/
+bin/
+obj/
+
+# OS specific ignores
+.DS_Store
+Thumbs.db

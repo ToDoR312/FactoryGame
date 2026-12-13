@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ComponentDef" format=3 uid="uid://utxdnjd0ed3n"]
+
+[ext_resource type="Script" uid="uid://cfaa0nd5sab44" path="res://core/defs/component_def.gd" id="1_comp"]
+[ext_resource type="Script" uid="uid://m6w5twsohnwg" path="res://core/defs/port_def.gd" id="2_port"]
+
+[sub_resource type="Resource" id="Resource_energy_out"]
+script = ExtResource("2_port")
+is_output = true
+capacity = 150.0
+side = 1
+
+[resource]
+script = ExtResource("1_comp")
+id = &"regulateur_vrm"
+display_name = "Régulateur VRM"
+cost = 30.0
+ports = Array[ExtResource("2_port")]([SubResource("Resource_energy_out")])
+heat_output = 25.0
+color = Color(0.95, 0.8, 0.2, 1)

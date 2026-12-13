@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ComponentDef" format=3 uid="uid://dr6k16gtghj8j"]
+
+[ext_resource type="Script" uid="uid://cfaa0nd5sab44" path="res://core/defs/component_def.gd" id="1_comp"]
+[ext_resource type="Script" uid="uid://m6w5twsohnwg" path="res://core/defs/port_def.gd" id="2_port"]
+
+[sub_resource type="Resource" id="Resource_energy_in"]
+script = ExtResource("2_port")
+capacity = 50.0
+
+[sub_resource type="Resource" id="Resource_data_out"]
+script = ExtResource("2_port")
+flow = 1
+is_output = true
+capacity = 10.0
+side = 1
+
+[resource]
+script = ExtResource("1_comp")
+id = &"slot_ram"
+display_name = "Slot RAM"
+cost = 30.0
+ports = Array[ExtResource("2_port")]([SubResource("Resource_energy_in"), SubResource("Resource_data_out")])
+power_draw = 10.0
+heat_output = 10.0
+compute_multiplier = 1.5
+color = Color(0.25, 0.55, 0.9, 1)
